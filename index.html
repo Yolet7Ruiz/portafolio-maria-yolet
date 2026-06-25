@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>María Yolet | Portafolio Profesional</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-purple-200 selection:text-purple-900 min-h-screen">
+
+  <nav class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md border-b border-slate-100 z-40">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-purple-500 to-indigo-600 flex items-center justify-center text-white font-bold text-lg shadow-md shadow-purple-500/20">
+          M
+        </div>
+        <span class="text-xl font-bold tracking-tight text-slate-900">
+          <span class="text-purple-600">María</span> <span class="text-slate-400 font-normal">Yolet</span>
+        </span>
+      </div>
+      <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+        <a href="#inicio" class="hover:text-purple-600 transition-colors">Inicio</a>
+        <a href="#sobre-mi" class="hover:text-purple-600 transition-colors">Sobre mí</a>
+        <a href="#habilidades" class="hover:text-purple-600 transition-colors">Habilidades</a>
+        <a href="#proyectos" class="hover:text-purple-600 transition-colors">Proyectos</a>
+        <a href="#contacto" class="bg-purple-50 text-purple-700 px-4 py-2 rounded-lg hover:bg-purple-100 transition-all duration-200 font-semibold">Contacto</a>
+      </div>
+      <button id="menu-btn" class="md:hidden text-slate-600 hover:text-purple-600 focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-6 py-4 space-y-3">
+      <a href="#inicio" class="mobile-link block text-slate-600 hover:text-purple-600 font-medium">Inicio</a>
+      <a href="#sobre-mi" class="mobile-link block text-slate-600 hover:text-purple-600 font-medium">Sobre mí</a>
+      <a href="#habilidades" class="mobile-link block text-slate-600 hover:text-purple-600 font-medium">Habilidades</a>
+      <a href="#proyectos" class="mobile-link block text-slate-600 hover:text-purple-600 font-medium">Proyectos</a>
+      <a href="#contacto" class="mobile-link block text-purple-600 font-semibold pt-2 border-t border-slate-100">Contacto</a>
+    </div>
+  </nav>
+
+  <section id="inicio" class="relative pt-36 pb-24 md:pt-48 md:pb-36 overflow-hidden purple-glow">
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-purple-200/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+      <span class="inline-flex items-center gap-1.5 bg-purple-50 border border-purple-100 text-purple-700 text-xs font-semibold px-4 py-1.5 rounded-full mb-6">
+        Disponible para Prácticas / Vacantes Jr.
+      </span>
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 mb-6 leading-tight">
+        Hola, soy <span class="bg-gradient-to-r from-purple-600 via-indigo-600 to-purple-700 bg-clip-text text-transparent">María Yolet Gómez Ruiz</span>
+      </h1>
+      <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
+        Estudiante de Ingeniería en Software apasionada por crear aplicaciones funcionales, con código limpio y una experiencia de usuario que de verdad destaque.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+        <a href="#contacto" class="w-full sm:w-auto px-8 py-4 bg-purple-600 hover:bg-purple-700 text-white font-semibold rounded-xl shadow-lg shadow-purple-600/20 transition-all duration-200 transform hover:-translate-y-0.5">
+          Conectar conmigo
+        </a>
+        <a href="#proyectos" class="w-full sm:w-auto px-8 py-4 bg-white hover:bg-slate-50 text-slate-700 font-semibold rounded-xl border border-slate-200 shadow-sm transition-all duration-200">
+          Explorar Proyectos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="py-20 bg-white border-t border-slate-100">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid md:grid-cols-5 gap-12 items-center">
+        <div class="md:col-span-2 flex justify-center">
+          <div class="relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-purple-600 to-indigo-600 rounded-2xl blur opacity-25"></div>
+            <div class="relative w-64 h-64 md:w-72 md:h-72 rounded-2xl bg-slate-100 border border-slate-200/50 flex flex-col items-center justify-center p-6 text-center">
+              <div class="w-24 h-24 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 text-4xl font-extrabold mb-4 shadow-sm">
+                MY
+              </div>
+              <h3 class="font-bold text-slate-800 text-lg">María Yolet Gómez</h3>
+              <p class="text-xs text-purple-600 font-medium mt-1">Ingeniera de Software en Formación</p>
+              <div class="w-full border-t border-slate-200/50 my-4"></div>
+              <p class="text-xs text-slate-500 italic">"Especializada en desarrollo Front-end y aplicaciones móviles organizadas."</p>
+            </div>
+          </div>
+        </div>
+        <div class="md:col-span-3 space-y-6">
+          <div>
+            <h2 class="text-xs uppercase tracking-widest text-purple-600 font-bold mb-2">Trayectoria</h2>
+            <h3 class="text-3xl font-extrabold text-slate-900">Sobre mí</h3>
+          </div>
+          <p class="text-slate-600 leading-relaxed text-base">
+            Me desempeño principalmente en el área de Frontend, creando aplicaciones web fluidas usando HTML, CSS y JavaScript Vanilla. Asimismo, desarrollo aplicaciones móviles modernas implementando Jetpack Compose.
+          </p>
+          <p class="text-slate-600 leading-relaxed text-base">
+            En el Backend cuento con conocimientos base sobre Clean Architecture y he trabajado con frameworks ligeros como Javalin y Ktor dentro del entorno de IntelliJ IDEA, gestionando bases de datos relacionales como MySQL y PostgreSQL.
+          </p>
+          <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-100">
+            <div class="flex items-start space-x-3">
+              <span class="p-1.5 rounded-lg bg-purple-50 text-purple-600 mt-1">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </span>
+              <div>
+                <h4 class="font-semibold text-slate-900 text-sm">Metodologías</h4>
+                <p class="text-xs text-slate-500">Ágil & Scrum</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-3">
+              <span class="p-1.5 rounded-lg bg-purple-50 text-purple-600 mt-1">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+              </span>
+              <div>
+                <h4 class="font-semibold text-slate-900 text-sm">Educación</h4>
+                <p class="text-xs text-slate-500">Universidad Politécnica de Chiapas</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades" class="py-20 bg-slate-50">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-purple-600 font-bold mb-2">Especialidades</h2>
+        <h3 class="text-3xl font-extrabold text-slate-900">Habilidades Técnicas</h3>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm">
+          <div class="w-12 h-12 bg-purple-50 rounded-xl flex items-center justify-center text-purple-600 mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+          </div>
+          <h4 class="font-bold text-slate-900 text-lg mb-3">Front & Mobile Development</h4>
+          <p class="text-slate-500 text-sm mb-6">Mi fuerte principal. Construcción de interfaces nativas en Android y web responsiva limpia.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="badge">HTML5 / CSS3</span>
+            <span class="badge">JavaScript (Vanilla)</span>
+            <span class="badge">Jetpack Compose</span>
+            <span class="badge">Kotlin</span>
+          </div>
+        </div>
+        <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm">
+          <div class="w-12 h-12 bg-purple-50 rounded-xl flex items-center justify-center text-purple-600 mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"></path></svg>
+          </div>
+          <h4 class="font-bold text-slate-900 text-lg mb-3">Backend & Databases</h4>
+          <p class="text-slate-500 text-sm mb-6">Manejo de microframeworks eficientes y bases de datos relacionales estándar de la industria.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="badge">Javalin</span>
+            <span class="badge">Ktor</span>
+            <span class="badge">MySQL Workbench</span>
+            <span class="badge">PostgreSQL</span>
+            <span class="badge">Clean Architecture</span>
+          </div>
+        </div>
+        <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm">
+          <div class="w-12 h-12 bg-purple-50 rounded-xl flex items-center justify-center text-purple-600 mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path></svg>
+          </div>
+          <h4 class="font-bold text-slate-900 text-lg mb-3">Herramientas & Entornos</h4>
+          <p class="text-slate-500 text-sm mb-6">Entornos esenciales de desarrollo y control de versiones que uso cotidianamente.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="badge">Git & GitHub</span>
+            <span class="badge">IntelliJ IDEA</span>
+            <span class="badge">Postman</span>
+            <span class="badge">Vercel (Despliegue)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section id="proyectos" class="py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="mb-16">
+      <h2 class="text-xs uppercase tracking-widest text-purple-600 font-bold mb-2">Creaciones</h2>
+      <h3 class="text-3xl font-extrabold text-slate-900">Proyectos Destacados</h3>
+    </div>
+
+  <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden flex flex-col">
+        <div class="relative w-full h-64 bg-slate-100 flex items-center justify-center overflow-hidden">
+          <img src="img/front1.png" alt="Proyecto Front 1" class="w-full h-full object-cover object-top">
+          <span class="absolute top-4 left-4 bg-purple-100 text-purple-700 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md z-10">Frontend</span>
+        </div>
+        <div class="p-6 flex-1">
+          <h4 class="font-bold text-slate-900 mb-2">Aplicación Web Interactiva</h4>
+          <p class="text-slate-500 text-xs leading-relaxed">Desarrollada con HTML, CSS y JavaScript Vanilla de manera altamente estructurada.</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden flex flex-col">
+        <div class="relative w-full h-64 bg-slate-100 flex items-center justify-center overflow-hidden">
+          <img src="img/front3.png" alt="Proyecto Front 2" class="w-full h-full object-cover object-top">
+          <span class="absolute top-4 left-4 bg-purple-100 text-purple-700 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md z-10">Frontend</span>
+        </div>
+        <div class="p-6 flex-1">
+          <h4 class="font-bold text-slate-900 mb-2">Interfaz UI Mobile Nativa</h4>
+          <p class="text-slate-500 text-xs leading-relaxed">Diseño responsivo de componentes móviles implementando Jetpack Compose.</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden flex flex-col">
+        <div class="relative w-full h-64 bg-slate-100 flex items-center justify-center overflow-hidden">
+          <img src="img/back1.png" alt="Proyecto Back 1" class="w-full h-full object-cover object-top">
+          <span class="absolute top-4 left-4 bg-indigo-100 text-indigo-700 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md z-10">Backend</span>
+        </div>
+        <div class="p-6 flex-1">
+          <h4 class="font-bold text-slate-900 mb-2">API REST con Javalin</h4>
+          <p class="text-slate-500 text-xs leading-relaxed">Lógica de servidor ligera estructurada bajo Clean Architecture.</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden flex flex-col">
+        <div class="relative w-full h-64 bg-slate-100 flex items-center justify-center overflow-hidden">
+          <img src="img/back2.png" alt="Proyecto Back 2" class="w-full h-full object-cover object-top">
+          <span class="absolute top-4 left-4 bg-indigo-100 text-indigo-700 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md z-10">Backend</span>
+        </div>
+        <div class="p-6 flex-1">
+          <h4 class="font-bold text-slate-900 mb-2">Servicio Web con Ktor</h4>
+          <p class="text-slate-500 text-xs leading-relaxed">Conexión, consultas y mapeo de datos con bases de datos relacionales.</p>
+        </div>
+      </div>
+    </div>
+</section>
+  <section id="contacto" class="bg-slate-900 text-white pt-24 pb-16">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-6">¡Iniciemos una conversación!</h2>
+      <p class="text-slate-400 max-w-md mx-auto mb-12 text-sm leading-relaxed">
+        Estoy lista para aportar mis conocimientos en tu próximo proyecto técnico. ¡Contáctame y platiquemos sobre cómo puedo sumarme!
+      </p>
+
+      <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl p-8 max-w-xl mx-auto mb-16 grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+        <div class="space-y-4">
+          <div class="flex items-center space-x-3 text-slate-300">
+            <span class="icon-box">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path></svg>
+            </span>
+            <div>
+              <p class="text-[10px] uppercase text-slate-500 font-bold">Ubicación</p>
+              <p class="text-sm font-semibold">Chiapas, México</p>
+            </div>
+          </div>
+          <div class="flex items-center space-x-3 text-slate-300">
+            <span class="icon-box">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1.3 1.3 0 01-.321.988l-1.305 1.305a12.94 12.94 0 005.292 5.292l1.305-1.305a1.3 1.3 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            </span>
+            <div>
+              <p class="text-[10px] uppercase text-slate-500 font-bold">Teléfono</p>
+              <p class="text-sm font-semibold text-purple-300">+52 961 123 4567</p>
+            </div>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div class="flex items-center space-x-3 text-slate-300">
+            <span class="icon-box">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            </span>
+            <div>
+              <p class="text-[10px] uppercase text-slate-500 font-bold">Correo Electrónico</p>
+              <p class="text-sm font-semibold">yoletgomez4@gmail.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-16">
+        <a href="https://www.linkedin.com/in/maría-yolet-gómez-ruiz-9a15923aa?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold rounded-xl shadow-sm transition-all duration-200 block text-sm">
+          LinkedIn
+        </a>
+        <a href="https://github.com/Yolet7Ruiz" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold rounded-xl border border-slate-700 shadow-sm transition-all duration-200 block text-sm">
+          GitHub
+        </a>
+        <a href="https://www.instagram.com/yolet_gomez_7" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold rounded-xl border border-slate-700 shadow-sm transition-all duration-200 block text-sm">
+          Instagram
+        </a>
+      </div>
+      <div class="border-t border-slate-800 pt-8 text-slate-500 text-xs">
+        <p>© 2026 María Yolet Gómez Ruiz. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
